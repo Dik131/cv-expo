@@ -1,4 +1,3 @@
-// CommandLine component: displays the decorative path and colored command
 import React from 'react';
 import { View as RNView, Text, TextInput, StyleSheet, TextInputProps } from 'react-native';
 

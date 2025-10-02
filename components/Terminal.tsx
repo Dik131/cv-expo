@@ -1,4 +1,3 @@
-// Main Terminal component logic
 import React, { useState, useRef } from 'react';
 import { ScrollView, StyleSheet, Text, View as RNView, Platform } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';

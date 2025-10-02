@@ -1,4 +1,3 @@
-// Displays output for terminal commands
 import React from 'react';
 import { View as RNView, StyleSheet } from 'react-native';
 

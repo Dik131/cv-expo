@@ -1,4 +1,3 @@
-// Holds the CommandPrompt input component
 import React from 'react';
 import { TextInput, View as RNView, StyleSheet } from 'react-native';
 
